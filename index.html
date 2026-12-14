@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tobias Fossard — Profil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@400;500;600&family=Noto+Serif+JP:wght@400&family=Amiri:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="editorial.css" />
+  <script>
+    const saved = localStorage.getItem("theme");
+    const prefersDark = matchMedia("(prefers-color-scheme: dark)").matches;
+    if (saved === "dark" || (!saved && prefersDark)) document.documentElement.dataset.theme = "dark";
+  </script>
+  <script src="script.js" defer></script>
+  <script src="editorial.js" defer></script>
+  <script src="contact.js" defer></script>
+</head>
+<body class="editorial">
+  <button class="theme-toggle" aria-label="Basculer le mode sombre">🌙</button>
+
+  <main class="page">
+
+    <!-- Couverture -->
+    <section class="cover reveal">
+
+      <h1 class="big-name" aria-label="Tobias Fossard">
+        <span class="line">Tobias</span>
+        <span class="line">Fossard</span>
+      </h1>
+
+      <div class="cover-meta">
+        <div class="avatar" aria-hidden="true">👩‍🎨</div>
+        <p class="role"><em>Étudiant</em> à Audencia</p>
+      </div>
+
+      <p class="bio">
+        Der er ikke noget interessant at laese her
+      </p>
+
+      <div class="actions">
+        <button class="btn btn-primary" id="no-click" type="button">Cliquez ici</button>
+      </div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <p class="toc-title">Sommaire</p>
+        <a href="#citation"><span class="toc-n">02</span><span class="toc-label">Citation</span><span class="toc-dots"></span><span class="toc-p">p. 2</span></a>
+        <a href="#formation"><span class="toc-n">03</span><span class="toc-label">Formation</span><span class="toc-dots"></span><span class="toc-p">p. 3</span></a>
+        <a href="#langues"><span class="toc-n">04</span><span class="toc-label">Langues</span><span class="toc-dots"></span><span class="toc-p">p. 4</span></a>
+        <a href="#contact"><span class="toc-n">05</span><span class="toc-label">Contact</span><span class="toc-dots"></span><span class="toc-p">p. 5</span></a>
+      </nav>
+
+      <ul class="links">
+        <li><a href="https://github.com/?locale=fr-fr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="gh-mark" fill="#181717" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57l-.02-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.21.69.82.57A12 12 0 0 0 12 .3"/></svg><span>GitHub</span></a></li>
+        <li><a href="https://www.linkedin.com/in/tobias-fossard" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0a66c2"/><g fill="#fff"><rect x="5" y="9.5" width="3" height="9.5"/><circle cx="6.5" cy="6.4" r="1.8"/><path d="M10.5 9.5h2.9v1.4c.5-.9 1.6-1.7 3.2-1.7 3 0 3.4 2 3.4 4.4V19h-3v-4.8c0-1.1 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5V19h-3z"/></g></svg><span>LinkedIn</span></a></li>
+        <li><a href="https://www.nvidia.com/fr-fr/" target="_blank" rel="noopener"><img class="link-logo" src="https://www.google.com/s2/favicons?domain=nvidia.com&amp;sz=64" alt="" width="18" height="18" /><span>NVIDIA</span></a></li>
+        <li><a href="https://www.rockstargames.com/VI/seized/human-experimentation" target="_blank" rel="noopener"><img class="link-logo gta-logo" src="images/gta6-logo.png" alt="" height="20" /><span>GTA VI</span></a></li>
+      </ul>
+    </section>
+
+    <!-- Citation -->
+    <section class="section reveal" id="citation">
+      <h2 class="section-title"><span class="num">N°02</span> Citation</h2>
+      <figure class="quote">
+        <blockquote class="pull">« Même la nuit la plus sombre prendra fin, et le soleil se lèvera. »</blockquote>
+        <figcaption class="quote-source">Victor Hugo</figcaption>
+      </figure>
+      <figure class="quote" lang="la">
+        <blockquote class="pull">« Amicus omni tempore diligit, et frater in adversitatibus agnoscitur. »</blockquote>
+        <figcaption class="quote-source">Proverbes 17:17</figcaption>
+      </figure>
+      <figure class="quote" lang="ja">
+        <blockquote class="pull">「千人の躊躇する兵よりも、一人の決意ある者の方が勝る。」</blockquote>
+        <figcaption class="quote-source">Oda Nobunaga</figcaption>
+      </figure>
+      <figure class="quote" lang="ar" dir="rtl">
+        <blockquote class="pull">« لا تبرر أفعالك للناس، فمن يحبك لا يحتاج ذلك، ومن يكرهك لن يصدقك. »</blockquote>
+        <figcaption class="quote-source">Imam Ali Ibn Abi Talib</figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote class="pull">« Faut savoir perdre une bataille pour gagner toute la guerre. »</blockquote>
+        <figcaption class="quote-source">Nihno</figcaption>
+      </figure>
+      <figure class="quote" lang="grc">
+        <blockquote class="pull">« Οὐδὲν ἀδύνατον τῷ πειρωμένῳ. »</blockquote>
+        <figcaption class="quote-source">Alexandre le Grand</figcaption>
+      </figure>
+      <figure class="quote" lang="mn">
+        <blockquote class="pull">« Айвал бүү хий, хийвэл бүү ай. »</blockquote>
+        <figcaption class="quote-source">Gengis Khan</figcaption>
+      </figure>
+    </section>
+
+    <!-- Formation -->
+    <section class="section reveal" id="formation">
+      <h2 class="section-title"><span class="num">N°03</span> Formation</h2>
+      <ol class="timeline">
+        <li>
+          <span class="date">2025 — aujourd'hui</span>
+          <div class="school">
+            <img class="school-logo" src="images/audencia-logo.png" alt="Logo Audencia" width="32" height="32" />
+            <div>
+              <h3>Audencia Business School</h3>
+              <p>Bachelor in Management (2ème année)</p>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Compétences -->
+    <section class="section reveal" id="langues">
+      <h2 class="section-title"><span class="num">N°04</span> Langues</h2>
+      <p class="skills-sentence">
+        <span lang="ru">Здесь тоже нет ничего интересного для чтения</span>
+      </p>
+    </section>
+
+
+    <!-- Contact -->
+    <section class="section reveal" id="contact">
+      <h2 class="section-title"><span class="num">N°05</span> Contact</h2>
+      <p class="contact-intro">Un retour sur ma <em>page de profil</em> ?</p>
+      <form class="contact-form" id="contact-form" novalidate>
+        <!-- anti-spam : champ invisible que seuls les robots remplissent -->
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" />
+        <div class="field-row">
+          <label class="field">
+            <span>Nom</span>
+            <input type="text" name="name" placeholder="Ton nom" required />
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" placeholder="toi@exemple.fr" required />
+          </label>
+        </div>
+        <label class="field">
+          <span>Message</span>
+          <textarea name="message" rows="5" placeholder="Bonjour Tobias…" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+        <p class="form-note" role="status" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <div id="error-layer" aria-live="polite"></div>
+</body>
+</html>
